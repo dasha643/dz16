@@ -1,0 +1,5 @@
+[
+    {"product_id": 6, "name": "Монітор", "price": 6000, "category": "Електроніка"},
+    {"product_id": 7, "name": "Шафа", "price": 8000, "category": "Меблі"},
+    {"product_id": 8, "name": "Навушники", "price": 1500, "category": "Електроніка"}
+]

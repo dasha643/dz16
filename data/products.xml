@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products>
+    <product>
+        <product_id>9</product_id>
+        <name>Планшет</name>
+        <price>10000</price>
+        <category>Електроніка</category>
+    </product>
+    <product>
+        <product_id>10</product_id>
+        <name>Диван</name>
+        <price>12000</price>
+        <category>Меблі</category>
+    </product>
+</products>

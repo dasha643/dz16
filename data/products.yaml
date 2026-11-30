@@ -1,0 +1,8 @@
+- product_id: 11
+  name: "Годинник"
+  price: 3500.0
+  category: "Аксесуари"
+- product_id: 12
+  name: "Рюкзак"
+  price: 1800.0
+  category: "Аксесуари"
