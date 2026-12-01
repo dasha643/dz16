@@ -1,21 +1,36 @@
-class DataAnalyzer:
-    def calculate_total_value(self, products):
-        return sum(prod.price for prod in products)
+from collections import defaultdict
 
-    def calculate_average_price(self, products):
+
+class DataAnalyzer:
+    """аналітика над списком товарів"""
+
+    @staticmethod
+    def calculate_total_value(products: list) -> float:
+        """сумарна вартість товарів"""
+
+        return sum(product.price for product in products)
+
+    @staticmethod
+    def calculate_average_price(products: list) -> float:
+        """середня ціна товарів"""
+
         if not products:
             return 0.0
-        return self.calculate_total_value(products) / len(products)
+        return DataAnalyzer.calculate_total_value(products) / len(products)
 
-    def get_most_expensive(self, products):
+    @staticmethod
+    def get_most_expensive(products: list):
+        """найдорожчий товар або None, якщо список пустий"""
+
         if not products:
             return None
-        return max(products, key=lambda prod: prod.price)
+        return max(products, key=lambda product: product.price)
 
-    def group_by_category(self, products):
-        grouped = {}
-        for prod in products:
-            if prod.category not in grouped:
-                grouped[prod.category] = []
-            grouped[prod.category].append(prod)
-        return grouped
+    @staticmethod
+    def group_by_category(products: list) -> dict:
+        """групує товари за категорією"""
+
+        grouped = defaultdict(list)
+        for product in products:
+            grouped[product.category].append(product)
+        return dict(grouped)
